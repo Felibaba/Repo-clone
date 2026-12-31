@@ -60,8 +60,12 @@
     "published_at": "2026-12-30T06:37:38+00:00"
   },
   "6": {
-    "status": "publishing",
-    "updated_at": "2026-12-30T06:40:32+00:00",
-    "post_id": "6b34a75ed7fe3093da65913b"
+    "status": "published",
+    "updated_at": "2026-12-31T02:51:34+00:00",
+    "post_id": "6b34a75ed7fe3093da65913b",
+    "urls": [
+      "https://www.tiktok.com/@sendi_web/video/7724988686579813652"
+    ],
+    "published_at": "2026-12-31T02:51:34+00:00"
   }
 }
